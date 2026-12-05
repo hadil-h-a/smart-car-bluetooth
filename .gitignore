@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+*.iml
+.idea/
+.vscode/
+local.properties
+# Python
+__pycache__/
+*.pyc
+.venv/
+# Secrets (ne jamais envoyer sur GitHub)
+.env
+*.jks
+key.properties

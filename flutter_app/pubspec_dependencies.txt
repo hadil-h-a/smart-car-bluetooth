@@ -1,0 +1,4 @@
+Commandes a lancer apres "flutter create smart_car_bt" :
+
+flutter pub add flutter_bluetooth_classic_serial permission_handler http material_ui
+flutter pub get
